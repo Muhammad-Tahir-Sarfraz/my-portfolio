@@ -38,6 +38,14 @@
   cursor: pointer;
 }
 
+.hire{
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border: none;
+}
 
 @media (max-width: 768px) {
   .menu-btn {
@@ -62,11 +70,6 @@
   }
 
 
-  
-   .navbar {
-    display: flex;
-    justify-content: space-around;
-   }
 
   .menu{
   border-bottom: 1px solid black;  
