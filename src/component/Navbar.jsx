@@ -26,7 +26,9 @@ const Navbar = () => {
        <a href="" className="menu">Portfolio</a>
        <a href="" className="menu">Blogs</a>
       </div>
-      <button className='hire'>Hire me</button>
+      <button className='hire'>
+        <a href="https://wa.me/923260776745" class="whtsp"> Hire me  </a>
+      </button>
        
         
    
