@@ -15,8 +15,8 @@
 }
 
 .logoImg{
-    width: 150px;
-    height: 35px;
+    width: 180px;
+    height: 40px;
 }
 
 .nav-links {
@@ -54,6 +54,12 @@
 
 @media (max-width: 768px) {
    
+
+  
+.logoImg{
+    width: 120px;
+    height: 20px;
+}
   
 .navbar {
   display: flex;
@@ -90,8 +96,8 @@
 }
 
 .logoImg{
-    width: 180px;
-    height: 70px;
+    width: 130px;
+    height: 40px;
 }
 
 .whtsp{
