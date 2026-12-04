@@ -43,6 +43,8 @@
   background-color: black;
   padding: 4px 8px;
   border: none;
+  box-shadow:rgba(0, 0, 0, 0.08);
+  border-radius: 5px;
 }
 
 .whtsp{
@@ -79,7 +81,6 @@
     left: 0px;
     flex-direction: column;
     background-color: #ffffff;
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
     z-index: 100;
   }
   
