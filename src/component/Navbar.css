@@ -7,7 +7,7 @@
 .navbar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
   padding: 16px 32px;
   background-color: #ffffff;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -52,6 +52,14 @@
 }
 
 @media (max-width: 768px) {
+   
+  
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+
   .menu-btn {
     display: block;
   }
@@ -81,8 +89,8 @@
 }
 
 .logoImg{
-    width: 140px;
-    height: 40px;
+    width: 150px;
+    height: 50px;
 }
 
 .whtsp{
