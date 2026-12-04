@@ -1,0 +1,172 @@
+.ftrmainbox{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+   box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.ftrbox1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 30%;
+    border-right: 1px solid rgba(0, 0, 0, 0.567);
+
+}
+
+.ftrbox2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    width: 30%;
+    border-right: 1px solid rgba(0, 0, 0, 0.567);
+
+}
+
+.ftrmenu{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;margin-top: 10px;
+}
+
+.ftrmenuicon{
+    /* font-size: 16px; */
+    /* margin-right: 10px; */
+}
+
+.ftrbox3{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px 10px;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    padding: 50px;
+}
+
+.ftrpic{
+    width: 200px;
+    height: 50px;
+}
+
+.ftrtext{
+    font-size: 14px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.btmbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 80px;
+    border-top: 1px solid rgba(0, 0, 0, 0.567);
+}
+
+.call{
+    color: black;
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+/* for tablet responsive */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .ftrmainbox {
+    padding: 35px 25px;
+  }
+
+  .ftrbox1,
+  .ftrbox2,
+  .ftrbox3 {
+    width: 30%;
+  }
+
+  .ftrbox2 {
+    padding-left: 70px;
+  }
+
+  .ftrbox3 {
+    padding: 20px;
+  }
+
+  .btmbar {
+    padding: 12px 30px;
+  }
+}
+
+
+
+
+
+
+
+/* for mobile responsive */
+
+@media (max-width: 768px) {
+  .ftrmainbox {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 30px 20px;
+  }
+
+  .ftrbox1 {
+    width: 100%;
+    padding: 0 0 20px 0;
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    align-items: center;
+    text-align: center;
+  }
+
+  .ftrbox2 {
+    margin-top: 30px;
+    padding-left: 0;
+  }
+
+  .ftrmenu{
+    font-size: 12px;margin-top: 10px;
+}
+
+  .ftrbox3 {
+    width: 40%;
+    padding: 0px;
+    gap:5px 5px;
+    margin-top: 30px;
+  }
+
+  .ftrtext {
+    margin-left: 0;
+  }
+
+  .btmbar {
+    flex-direction:row;
+    padding: 10px 20px;
+  }
+}
+
+.call{
+    font-size: 8px;
+}
