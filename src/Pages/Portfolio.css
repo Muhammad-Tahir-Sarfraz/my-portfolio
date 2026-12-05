@@ -1,0 +1,230 @@
+.porthero{
+    display: flex;
+    padding: 100px;
+    gap: 20px;
+}
+
+.porttheory{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.porttextbtn{
+  color: #000000;
+  font-size: 14px;
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 10px;
+  border: 1px solid #000000;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.237);
+  cursor: pointer;
+}
+
+.porttlt{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.portdes{
+    font-size: 20px;
+}
+
+.portbtnbox{
+    display: flex;
+    gap: 30px;
+}
+
+.vwprojectbtn{
+      display: inline-block;
+  align-self: flex-start;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 8px 16px;
+  border: 1px solid white;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12)
+}
+
+.vwprojectbtn:hover{   
+  background-color:white;
+  color:black;
+  border: 1px solid black;
+}
+
+.contactbtn{
+  display: inline-block;
+  align-self: flex-start;
+  background-color:white;
+  color:black;
+  font-size: 18px;
+  padding: 8px 16px;
+  border: 1px solid black;
+  border-radius: 30px;
+  font-weight: 500; 
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12)
+}
+
+.contactbtn:hover{
+   background-color:black;
+  color:white;
+  border: 1px solid white;
+}
+
+.projectdtl{
+    display: flex;
+    border-top: 2px solid black;
+    padding-top: 20px;
+    gap: 40px;
+}
+
+.dtltlt{
+    font-size: 16px;
+}
+
+.dtlcount{
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.portfolioimgbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+.portimghero{
+    width: 90%;
+}
+
+/* -----------------------------------------------------responsive for tablet-------------------------------------------------- */
+/* Tablet Responsive (1024px aur us se kam) */
+@media (max-width: 1024px) {
+  .porthero {
+    padding: 60px 36px;
+    gap: 24px;
+  }
+
+  .porttheory {
+    width: 55%;
+    gap: 20px;
+  }
+
+  .porttlt {
+    font-size: 42px;
+    line-height: 1.15;
+  }
+
+  .portdes {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .portbtnbox {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .vwprojectbtn,
+  .contactbtn {
+    font-size: 15px;
+    padding: 8px 16px;
+    white-space: nowrap;
+  }
+
+  .projectdtl {
+    gap: 24px;
+    padding-top: 16px;
+    flex-wrap: wrap;
+  }
+
+  .dtltlt {
+    font-size: 14px;
+  }
+
+  .dtlcount {
+    font-size: 20px;
+  }
+
+  .portfolioimgbox {
+    width: 45%;
+  }
+
+  .portimghero {
+    width: 100%;
+  }
+}
+
+
+
+
+/* -----------------------------------------------------responsive for mobile-------------------------------------------------- */
+/* Mobile Responsive (600px aur us se kam) */
+@media (max-width: 600px) {
+  .porthero {
+    flex-direction: column;
+    padding: 36px 16px;
+    gap: 28px;
+  }
+
+  .porttheory {
+    width: 100%;
+    gap: 18px;
+  }
+
+  .porttextbtn {
+    font-size: 13px;
+    padding: 4px 12px;
+  }
+
+  .porttlt {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .portdes {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .portbtnbox {
+    gap: 12px;
+    width: 100%;
+  }
+
+  .vwprojectbtn,
+  .contactbtn {
+    text-align: center;
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+
+  .projectdtl {
+    gap: 20px;
+    padding-top: 16px;
+  }
+
+  .dtltlt {
+    font-size: 10px;
+  }
+
+  .dtlcount {
+    font-size: 16px;
+  }
+
+  .portfolioimgbox {
+    width: 100%;
+    order: -1; /* image upar rakhni ho to rakhein, warna is line ko hata dein */
+  }
+
+  .portimghero {
+    width: 100%;
+    max-width: 340px;
+  }
+}
