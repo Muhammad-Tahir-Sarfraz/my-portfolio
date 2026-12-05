@@ -6,7 +6,7 @@
 }
 
 .hmhrcontainer1{
-    width: 45%;
+    width: 50%;
     display: flex;
     flex-direction: column;
     padding-left: 50px;
@@ -31,7 +31,7 @@
 }
 
 .hmhrpargraph{
-    font-size: 18px;
+    font-size: 14px;
 }
 
 .hire-btn {
@@ -105,7 +105,7 @@
   }
    
 
-  .hmhrcontainer1{
+  /* .hmhrcontainer1{
     gap:10px 0px;
 }
 
@@ -115,7 +115,7 @@
 
   .hmhrpargraph {
     font-size: 13px;
-  }
+  } */
 
   .hire-btn {
     margin-top: 15px;
