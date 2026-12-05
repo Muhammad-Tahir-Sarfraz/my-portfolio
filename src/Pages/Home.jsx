@@ -25,8 +25,13 @@ export default function Home() {
         my focus is simple — beautiful design, smooth performance, and a website 
         that truly works for you.
        </p>
-
        <a href="https://wa.me/923260776745" target="_blank"rel="noopener noreferrer" className="hire-btn">Hire Me</a>
+
+       <div className='service'>
+        <div className='srvcbox'><h1 className='srvcboxtlt' >5+</h1><p className='srvcboxdes'>Practice Projects</p></div>   
+        <div className='srvcbox'><h1 className='srvcboxtlt' >100%</h1><p className='srvcboxdes'>Commitment</p></div>
+        <div><h1 className='srvcboxtlt' >24 Hours</h1><p className='srvcboxdes'>Reply Within</p></div>        
+       </div>
 
       </div>
 
