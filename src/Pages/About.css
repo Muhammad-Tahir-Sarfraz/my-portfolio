@@ -1,0 +1,193 @@
+.about-hero-sec{
+  /* background-image: url("../assets/about-hero.jpg"); */
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+  width: 100%;
+  border-radius: 0;
+  min-height: 400px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 100px;
+  padding-bottom: 30px;
+  gap: 20px;
+}
+
+.theory{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.textbtn{
+  color: #000000;
+  font-size: 14px;
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 10px;
+  border: 1px solid #000000;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+
+}
+
+.abouttitle{
+    font-size: 60px;
+}
+
+.aboutdes{
+   font-size: 20px;
+
+   }
+
+.skillbtn{
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 18px;
+  padding: 8px 16px;
+  border: 1px solid white;
+  border-radius: 30px;
+  font-weight: 500;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12)
+}
+
+
+
+.skillbtn:hover{
+  
+  background-color:white;
+  color:black;
+  border: 1px solid black;
+}
+
+.buildbtn{
+  display: inline-block;
+  align-self: flex-start;
+  background-color:white;
+  color:black;
+  font-size: 18px;
+  padding: 8px 16px;
+  border: 1px solid black;
+  border-radius: 30px;
+  font-weight: 500; 
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.12)
+}
+
+.buildbtn:hover{
+  background-color:black;
+  color:white;
+  border: 1px solid white;
+}
+
+.seviceinfobox{
+    display: flex;
+    border-top: 2px solid black;
+    padding-top: 30px;
+    gap: 20px;
+    
+}
+
+.locAva{
+    font-size: 18px;
+    font-weight: 100;
+}
+
+
+.aboutsec1img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;  
+}
+.systemimg{
+    display: block;
+    width: 90%;
+    transition:transform 0.8s ease;
+}
+
+.systemimg:hover {
+  transform: scale(1.04); 
+}
+
+
+/* -----------------------------------------------------responsive for tablet-------------------------------------------------- */
+/* Tablet Responsive (1024px aur us se kam) */
+@media (max-width: 1024px) {
+  .about-hero-sec {
+    padding: 60px 40px 30px;
+    gap: 24px;
+  }
+
+  .theory {
+    width: 55%;
+    gap: 10px;
+  }
+
+  .abouttitle {
+    font-size: 30px;
+    line-height: 1.15;
+  }
+
+  .aboutdes {
+    font-size: 17px;
+  }
+
+  .skillbtn,
+  .buildbtn {
+    font-size: 16px;
+    padding: 8px 15px;
+  }
+
+  .seviceinfobox {
+    padding-top: 20px;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .locAva {
+    font-size: 15px;
+  }
+
+  .aboutsec1img {
+    width: 45%;
+  }
+
+  .systemimg {
+    width: 100%;
+  }
+}  
+
+/* -----------------------------------------------------responsive for mobile-------------------------------------------------- */
+@media (max-width: 768px) {
+  .about-hero-sec {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px 28px 30px;
+    gap: 32px;
+  }
+
+  .theory,
+  .aboutsec1img {
+    width: 100%;
+  }
+
+  .abouttitle {
+    font-size: 36px;
+  }
+
+  .aboutsec1img{
+    order: -1; 
+}
+
+  .systemimg {
+    width: 100%;
+
+  }
+}
