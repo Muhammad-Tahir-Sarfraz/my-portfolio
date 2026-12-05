@@ -27,7 +27,7 @@
 .menu{
     text-decoration: none;
     color:black;
-    font-size: 20px;
+    font-size:20px;
     font-weight: bold;    
 }
 
@@ -37,6 +37,7 @@
   border: none;
   font-size: 22px;
   cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.237);
 }
 
 
@@ -54,9 +55,39 @@
 
 
 
+/* ---------------------------------------------------responsive for tablet ---------------------------------------- */
 
+/* Tablet Responsive (1024px aur us se kam) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 14px 20px;
+    justify-content: space-between;
+  }
 
-/* for mobile responsive */
+  .logoImg {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .menu {
+    font-size: 18px;
+    white-space: nowrap;
+  }
+
+  .whtsp {
+    font-size: 15px;
+    padding: 6px 10px;
+    white-space: nowrap;
+  }
+}
+
+/* ---------------------------------------------------responsive for mobile ---------------------------------------- */
+
 
 @media (max-width: 768px) {
      
