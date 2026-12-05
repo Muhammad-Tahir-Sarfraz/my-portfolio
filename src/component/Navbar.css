@@ -15,8 +15,8 @@
 }
 
 .logoImg{
-    width: 180px;
-    height: 40px;
+    width: 240px;
+    height: 60px;
 }
 
 .nav-links {
@@ -27,7 +27,7 @@
 .menu{
     text-decoration: none;
     color:black;
-    font-size: 16px;
+    font-size: 20px;
     font-weight: bold;    
 }
 
@@ -39,19 +39,16 @@
   cursor: pointer;
 }
 
-.hire{
-  background-color: black;
-  padding: 4px 8px;
-  border: none;
-  box-shadow:rgba(0, 0, 0, 0.08);
-  border-radius: 2px;
-}
 
 .whtsp{
   text-decoration: none;
   color: white;
-  font-size: 14px;
+  font-size: 18px;
   font-weight: bold;
+  background-color: black;
+  padding: 6px 12px;
+  box-shadow:rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
 }
 
 

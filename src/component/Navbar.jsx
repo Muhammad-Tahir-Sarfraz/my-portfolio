@@ -2,6 +2,7 @@ import './Navbar.css'
 import navLogo from '../assets/logo.jpg'
 import React, {useState} from 'react'
 
+
 const Navbar = () => {
   const[menuopen, setMenuopen] = useState(false)
 
@@ -20,15 +21,13 @@ const Navbar = () => {
        </button>
       <img src={navLogo} class="logoImg" />
       <div className={menuopen ? 'nav-links open' : 'nav-links'}>
-       <a href="" className="menu">Home</a>
-       <a href="" className="menu">About</a>
-       <a href="" className="menu">Contact</a>
-       <a href="" className="menu">Portfolio</a>
-       <a href="" className="menu">Blogs</a>
+       <a to="/" className="menu">Home</a>
+       <a to="/about" className="menu">About</a>
+       <a to="/contact" className="menu">Contact</a>
+       <a to="/portfolio" className="menu">Portfolio</a>
+       <a to="/blogs" className="menu">Blogs</a>
       </div>
-      <button className='hire'>
-        <a href="https://wa.me/923260776745" class="whtsp"> Hire me  </a>
-      </button>
+      <a href="https://wa.me/923260776745" class="whtsp"> Hire me  </a>
        
         
    

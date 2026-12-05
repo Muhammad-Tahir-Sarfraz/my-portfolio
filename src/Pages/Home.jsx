@@ -9,7 +9,7 @@ export default function Home() {
 
 
       <div className='hmhrcontainer1'>
-       <a className='textbtn'>WEB  DEVELOPER</a>
+       <p className='textbtn'>WEB  DEVELOPER</p>
 
        <h1 className='hmhrtitle'>Your Business Deserves <br/>A Website That Works</h1>
 
@@ -17,7 +17,7 @@ export default function Home() {
         I’m Muhammad Tahir Sarfraz — Web Developer from Lahore.<br/><br/>
 
         I build clean, fast, and professional websites for businesses, portfolios, and online stores.
-        Using WordPress, Elementor, HTML, CSS, and JavaScript, I create modern, mobile-friendly,
+        Using WordPress, Elementor, HTML, CSS, basic JavaScript, and React I create modern, mobile-friendly,
         and SEO-ready websites that not only look premium but also help your business grow,
         build trust, and convert visitors into customers.<br/><br/>
 
@@ -38,7 +38,7 @@ export default function Home() {
 
       <div className='hmhrcontainer2'>
         <img src={heroImg} className='heroimg'/>
-        <p style={{textAlign:'center',fontSize:'10px', marginTop:'10px'}}>MUHAMMAD TAHIR SARFRAZ</p>
+        <p style={{textAlign:'center',fontSize:'14px', marginTop:'15px'}}>MUHAMMAD TAHIR SARFRAZ</p>
       </div>
 
     </div>
