@@ -1,0 +1,123 @@
+.blgherosection{
+    padding: 100px;
+    display: flex;
+    gap: 20px;
+}
+
+.blgtheorybox{
+    padding-left:50px ;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.blgtxtbtn{
+  background-color: black;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 50px;
+  display: inline-block;
+  width: fit-content;
+}
+
+.blgtlt{
+    font-size: 60px;
+}
+
+.blgdes{
+    font-size: 20px;
+}
+
+.blgimgbox{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.blgimg{
+    width: 80%;
+}
+
+/* -----------------------------------------------------responsive for Tablet-------------------------------------------------- */
+
+
+/* Chota Tablet / Bari Mobile - 768px se neechay */
+@media (max-width: 1080px) {
+  .blgherosection {
+    padding: 30px;
+    gap: 10px;
+  }
+
+  
+.blgtheorybox{
+    width: 60%;
+    padding: 0px;
+    gap: 20px;
+}
+
+.blgtxtbtn{
+ font-size: 14px;
+ padding: 8px 16px;
+
+}
+
+  .blgtlt {
+    font-size: 36px;
+  }
+
+  .blgdes {
+    font-size: 17px;
+  }
+
+  .blgimgbox {
+    width: 40%;
+  }
+
+  .blgimg {
+    width: 85%;
+  }
+}
+
+
+/* -----------------------------------------------------responsive for mobile-------------------------------------------------- */
+@media (max-width: 767px){
+.blgherosection {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  
+.blgtheorybox{
+    width: 100%;
+    padding: 0px;
+    gap: 20px;
+}
+  
+ .blgtxtbtn{
+    font-size: 12px;
+  padding: 5px 12px;
+
+}
+
+  .blgtlt {
+    font-size: 24px;
+  }
+
+  .blgdes {
+    font-size: 14px;
+  }
+
+  .blgimgbox {
+    width: 100%;
+    order: -1;
+  }
+
+  .blgimg {
+    width: 100%;
+  }
+
+}

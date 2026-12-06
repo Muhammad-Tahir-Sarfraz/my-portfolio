@@ -92,20 +92,21 @@
 
 
 
-/* tablet responsive */
+/*---------------------------------------------------- responsive for mobile hero section-----------------------------------------------*/
 
 
 @media (min-width: 769px) and (max-width: 850px) {
   .homeherosection {
     display: flex;
     justify-content: space-evenly;
-    padding: 30px 0px;
-    gap: 20px;
+    padding: 20px 0px;
+    gap: 0px;
     align-items: center;
   }
    
 
   .hmhrcontainer1{
+    width: 60%;
     gap:10px 0px;
 }
 
@@ -120,12 +121,26 @@
   .hire-btn {
     margin-top: 15px;
   }
+ 
+  .srvcboxtlt{
+  font-size: 20px;
+ }
+
+.srvcboxdes{
+  font-size: 14px;
+}
+
+
+.hmhrcontainer2{
+    width: 40%;
+}
+
 }
 
 
 
 
-/* mobile responsive  */
+/*---------------------------------------------------- responsive for mobile hero section---------------------------------------------------  */
 
 @media (max-width: 768px) {
   .homeherosection {
@@ -159,7 +174,13 @@
   .hire-btn {
     margin-top: 15px;
   }
+.srvcboxtlt{
+  font-size: 16px;
+}
 
+.srvcboxdes{
+  font-size: 12px;
+}
   .heroimg {
     width: 100%;
     max-width: 360px;
@@ -170,8 +191,458 @@
  /* ---------------------------------------------------------------------------------------------------------------------------------
   ---------------------------------------------------section 2 of home page -------------------------------------------------------
   ---------------------------------------------------------------------------------------------------------------------------------  */
+.hmsecttion2{
+  padding: 50px;
+  background-color:rgba(240, 248, 255, 0.514);
+}
 
-  .secttion2{
-    background-color:#ededed78 ;
-    height: 500px;
+.hmprojecttlt{
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.hmprojectdes{
+  font-size: 20px;
+}
+
+.hmprojectbtn{
+  background-color: #000000;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 30px;
+  border: 2px solid white;
+  border-radius: 30px;
+  text-decoration: none;
+  float: right;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hmprojectbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+
+
+
+
+.projectbox{
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 30px;
+}
+
+.viewproject{
+  width: 30%;
+  border: 2px solid black;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color:white;
+}
+
+.projectdemovideo{
+  border-radius: 10px;
+  border: 1px solid black;
+  cursor: not-allowed;
+}
+
+.projecttlt{
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.projectdes{
+  font-size: 18px;
+}
+
+.projectbtn{
+  align-self: flex-end;
+  width: fit-content;
+  font-size: 18px;
+  font-weight: bold;
+  border: 1px solid black;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 4px 14px;
+  float: right;
+  cursor:pointer;
+}
+
+/*----------------------------------------------------responsive for tablet section2---------------------------------------------------  */
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+
+  .hmsecttion2 {
+    padding: 30px;
   }
+
+  .hmprojecttlt {
+    font-size: 45px;
+  }
+
+  .hmprojectdes {
+    font-size: 17px;
+  }
+
+  .hmprojectbtn {
+    font-size: 17px;
+    padding: 9px 22px;
+  }
+
+  .projectbox {
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .viewproject {
+    width: 42%;
+  }
+
+  .projecttlt {
+    font-size: 25px;
+  }
+
+  .projectdes {
+    font-size: 16px;
+  }
+
+  .projectbtn {
+    font-size: 16px;
+  }
+}
+
+
+/*---------------------------------------------------- responsive for mobile section2--------------------------------------------------  */
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+  .hmsecttion2 {
+    padding: 15px;
+  }
+
+  .hmprojecttlt {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .hmprojectdes {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  .hmprojectdes br {
+    display: none;
+  }
+
+  .hmprojectbtn {
+    float: none;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    font-size: 15px;
+    padding: 9px 20px;
+  }
+
+  .projectbox {
+    flex-direction: column;
+    padding: 5px;
+    gap: 25px;
+    margin-top: 25px;
+  }
+
+  .viewproject {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .projectdemovideo {
+    width: 100%;
+  }
+
+  .projecttlt {
+    font-size: 23px;
+  }
+
+  .projectdes {
+    font-size: 15px;
+  }
+
+  .projectbtn {
+    font-size: 15px;
+    padding: 7px 14px;
+  }
+}
+
+
+
+
+
+
+ /* ---------------------------------------------------------------------------------------------------------------------------------
+  ---------------------------------------------------section 3 of home page -------------------------------------------------------
+  ---------------------------------------------------------------------------------------------------------------------------------  */
+
+.hmabout{
+  width: 100%;
+  padding: 50px;
+  padding-left: 100px;
+  padding-right:100px ;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+}
+
+
+.hmabouttheory{
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.textabout{
+  font-size: 14px;
+}
+
+.hmabouttlt{
+  font-size:60px;
+}
+
+.hmaboutdes{
+  font-size: 20px;
+}
+
+.hmaboutlist{
+  font-size: 20px;
+}
+
+.hmaboutbtn {
+  display: inline-block;
+  width: fit-content;
+  background-color: #000000;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 30px;
+  border: 2px solid white;
+  border-radius: 30px;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-left: auto;
+}
+
+.hmaboutbtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+
+
+
+.skillbox {
+  width: 50%;
+  background: white;
+  border: 1px solid black;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.progresslabel{
+  font-size: 18px;
+}
+
+.skillbox h2{
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: #aaa;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  background: black;
+  border-radius: 20px;
+}
+
+
+
+/*----------------------------------------------------responsive for tablet section3---------------------------------------------------  */
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+
+  .hmabout {
+    padding: 40px 30px;
+    gap: 25px;
+    align-items: center;
+  }
+
+  .hmabouttheory {
+    width: 45%;
+    gap: 15px;
+  }
+
+  .textabout {
+    font-size: 13px;
+  }
+
+  .hmabouttlt {
+    font-size: 45px;
+  }
+
+  .hmaboutdes,
+  .hmaboutlist {
+    font-size: 17px;
+  }
+
+  .hmaboutbtn {
+    font-size: 17px;
+    padding: 9px 22px;
+  }
+
+  .skillbox {
+    width: 55%;
+    padding: 22px;
+    gap: 16px;
+  }
+
+  .skillbox h2 {
+    font-size: 22px;
+  }
+
+  .progresslabel {
+    font-size: 16px;
+  }
+
+  .progress {
+    height: 10px;
+  }
+}
+
+/* Small Tablet */
+@media (max-width: 768px) {
+
+  .hmabout {
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .hmabouttheory {
+    width: 48%;
+  }
+
+  .hmabouttlt {
+    font-size: 35px;
+  }
+
+  .hmaboutdes,
+  .hmaboutlist {
+    font-size: 15px;
+  }
+
+  .hmaboutbtn {
+    font-size: 15px;
+    padding: 8px 18px;
+  }
+
+  .skillbox {
+    width: 52%;
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .skillbox h2 {
+    font-size: 19px;
+  }
+
+  .progresslabel {
+    font-size: 15px;
+  }
+}
+
+/*----------------------------------------------------responsive for mobile section3-------------------------------------------------  */
+
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+  .hmabout {
+    width: 100%;
+    padding: 25px 15px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .hmabouttheory {
+    width: 100%;
+    gap: 15px;
+  }
+
+  .textabout {
+    font-size: 12px;
+  }
+
+  .hmabouttlt {
+    font-size: 35px;
+  }
+
+  .hmaboutdes,
+  .hmaboutlist {
+    font-size: 15px;
+  }
+
+  .hmaboutbtn {
+    font-size: 15px;
+    padding: 8px 20px;
+  }
+
+  .skillbox {
+    width: 100%;
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .skillbox h2 {
+    font-size: 20px;
+  }
+
+  .progresslabel {
+    font-size: 15px;
+  }
+
+  .progress {
+    height: 10px;
+  }
+}
+
+
+/* ---------------------------------------------------------------------------------------------------------------------------------
+  ---------------------------------------------------section 3 of home page -------------------------------------------------------
+  ---------------------------------------------------------------------------------------------------------------------------------  */
+
+
+

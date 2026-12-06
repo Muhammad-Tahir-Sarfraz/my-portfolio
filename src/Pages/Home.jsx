@@ -1,6 +1,9 @@
 import './Home.css'
 import heroImg from '../assets/hero-section.jpg'
-import React from 'react'
+import triofy from '../assets/triofy-fashion.mp4'
+import './About'
+
+
 
 export default function Home() {
   return (
@@ -45,18 +48,117 @@ export default function Home() {
 
 {/* 
   ---------------------------------------------------------------------------------------------------------------------------------
-  ---------------------------------------------------section 2 of home page -------------------------------------------------------
+  ---------------------------------------------------section 2 for portfolio secrion -------------------------------------------------------
   --------------------------------------------------------------------------------------------------------------------------------- */}
   
-  <div className='secttion2'>
-    <div className='section2box'>
-      <img src="" className='section2boximg'/>
-      <h3 ></h3>
+  <div className='hmsecttion2'>
+   <h1 className='hmprojecttlt'>My Projects</h1> 
+  <p className='hmprojectdes'> Real work. Real results. Every website below is built to look
+   beautiful and work perfectly for your business. These are not <br/>
+   just designs — they are fast, responsive websites built to help real businesses
+    grow online.</p>
+
+   <a href="/portfolio" className='hmprojectbtn'>View All Projects &nbsp; <i class="fa-solid fa-arrow-right"></i></a>
+
+   <div className='projectbox'>
+  
+    <div className='viewproject'>
+    <video  className='projectdemovideo' autoPlay loop muted playsInline width="100%">
+         <source src={triofy} type="video/mp4"/>
+    </video>
+      <h1 className='projecttlt'>Triofy Fashion</h1>
+      <p className='projectdes'>My E-commerce Website Project</p>
+      <button className='projectbtn'>View Project</button>
     </div>
 
+    
+    <div className='viewproject'>
+    <video className='projectdemovideo' autoPlay loop muted playsInline width="100%">
+         <source src={triofy} type="video/mp4" />
+    </video>
+      <h1 className='projecttlt'>Triofy Fashion</h1>
+      <p className='projectdes'>My E-commerce Website Project</p>
+      <button className='projectbtn'>View Project</button>
+    </div>
+
+    
+    <div className='viewproject'>
+    <video className='projectdemovideo' autoPlay loop muted playsInline width="100%">
+         <source src={triofy} type="video/mp4" />
+    </video>
+      <h1 className='projecttlt'>Triofy Fashion</h1>
+      <p className='projectdes'>My E-commerce Website Project</p>
+      <button className='projectbtn'>View Project</button>
+    </div>
+
+    
+   </div>
+   
   </div>
+  
    
-   
+   {/* 
+  ---------------------------------------------------------------------------------------------------------------------------------
+  ---------------------------------------------------section 3 for about section-------------------------------------------------------
+  --------------------------------------------------------------------------------------------------------------------------------- */}
+  
+  <div className='hmabout'>
+      <div className='hmabouttheory'>
+        <p className='textabout'>ABOUT ME</p>
+        <h1 className='hmabouttlt'>A Little<br/>
+            About Me</h1>
+            <p className='hmaboutdes'>I’m Tahir Sarfraz — a WordPress developer who helps small
+               businesses look credible online. I focus on clean layouts, 
+               fast loading and pages that are easy for clients to update</p>
+               <p className='hmaboutlist'><i class="fa-solid fa-circle-check"></i> &nbsp; Based in Lahore</p>
+               <p className='hmaboutlist'><i class="fa-solid fa-circle-check"></i> &nbsp; Available for Freelance</p>
+               <p className='hmaboutlist'><i class="fa-solid fa-circle-check"></i> &nbsp; Reply in 24h</p>
+               <a href="/About" className='hmaboutbtn'>MORE ABOUTE ME</a>
+      </div>
+
+
+           
+    <div className="skillbox">
+
+       <h2>MY SKILLS</h2>
+
+         <p className='progresslabel'>WordPress</p>
+           <div className="progress">
+             <div style={{width: "90%"}}></div>
+           </div>
+
+         <p className='progresslabel'>Elementor</p>
+            <div className="progress">
+               <div style={{width: "90%"}}></div>
+            </div>
+
+         <p className='progresslabel'>WooCommerce</p>
+            <div className="progress">
+              <div style={{width: "75%"}}></div>
+            </div>
+
+         <p className='progresslabel'>HTML / CSS</p>
+           <div className="progress">
+             <div style={{width: "80%"}}></div>
+           </div>
+
+         <p className='progresslabel'>JavaScript</p>
+           <div className="progress">
+             <div style={{width: "65%"}}></div>
+           </div>
+    
+          <p className='progresslabel'>React</p>
+            <div className="progress">
+              <div style={{width: "60%"}}></div>
+           </div>
+</div>
+ 
+
+
+  
+
+
+  </div>
    
    </>
   )

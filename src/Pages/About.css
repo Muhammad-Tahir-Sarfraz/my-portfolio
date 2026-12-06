@@ -109,11 +109,6 @@
 .systemimg{
     display: block;
     width: 90%;
-    transition:transform 0.8s ease;
-}
-
-.systemimg:hover {
-  transform: scale(1.04); 
 }
 
 
